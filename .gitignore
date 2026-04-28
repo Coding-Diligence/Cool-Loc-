@@ -1,0 +1,15 @@
+frontend/node_modules
+*/vendor
+
+*/package-lock.json
+
+*/.idea
+*/.vscode
+
+#.env # À décommenter si vous souhaitez ne pas inclure le fichier .env dans votre repo
+.env.local
+
+.DS_Store
+
+frontend/.env
+backend/.env

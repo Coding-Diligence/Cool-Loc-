@@ -1,0 +1,216 @@
+@import 'bulma/css/bulma.css';
+
+* {
+  /*font-family: Marianne, sans-serif;*/
+  font-family: "Google Sans", sans-serif;
+}
+
+.navbar-end > .navbar-item {
+  padding: 0.8rem 0 0.5rem 1rem !important;
+}
+
+.full-click {
+  pointer-events: none !important;
+}
+
+.is-primary {
+  background-color: #ff0054 !important;
+  color: white;
+}
+
+.is-secondary {
+  background-color: var(--bulma-body-background-color) !important;
+  color: var(--bulma-title-color) !important;
+}
+
+a.is-primary:hover, button.is-primary:hover {
+  background-color: #e5004a !important;
+}
+
+.title > a {
+  color: var(--bulma-title-color);
+}
+
+.progress.is-primary {
+  --bulma-progress-value-background-color: #ff0054;
+}
+
+.list-group .list-group-item {
+  border-radius: 0;
+  cursor: move;
+}
+
+.list-group .list-group-item:hover {
+  background-color: #f7f7f7;
+}
+
+.drop-zone {
+  border: 2px dashed #ccc;
+  border-radius: 5px;
+  padding: 20px;
+}
+
+.add-group-expense {
+  height: auto;
+  min-height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .add-group-expense-label {
+    color: #ccc;
+    font-size: 1rem;
+  }
+
+  &:hover {
+    cursor: pointer;
+  }
+}
+
+.addExpenseToPayCard {
+  margin: 12px;
+}
+
+.drop-zone:hover {
+  background-color: rgba(148, 163, 184, 0.06);
+  transition: background-color 0.2s;
+}
+
+.scrollMenu {
+  display: flex;
+  overflow-x: auto;
+}
+
+.delete-task-button:hover {
+  cursor: pointer;
+}
+
+.icon-black {
+  color: #000000;
+}
+
+.task-card-inside {
+  overflow-y: auto !important;
+  /*text-overflow: ellipsis;*/
+  /*display: inline-block !important;*/
+  /*word-break: break-word !important;*/
+}
+
+/*.task-title {*/
+/*  display: inline-block !important;*/
+/*  word-break: break-word !important;*/
+/*}*/
+
+.task-card:hover {
+  .delete-task-button {
+    display: block !important;
+  }
+
+  .edit-task-button {
+    display: block !important;
+  }
+}
+
+.delete-task-button:hover, .edit-task-button:hover {
+  color: #ff0054 !important;
+}
+
+.expense-card-title {
+  display: inline-block !important;
+  word-break: break-word !important;
+}
+
+.side-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.date-picker {
+  width: 100%;
+}
+
+.showHidePassword:hover {
+  cursor: pointer;
+}
+
+.notifications-section {
+  margin: 10px 0;
+  gap: 10px;
+}
+
+.finish-task-icon {
+  &:hover {
+    cursor: pointer;
+  }
+}
+
+.task-completed {
+  text-decoration: line-through;
+}
+
+.notifications-section {
+  margin: 10px 0;
+  gap: 10px;
+}
+
+.message {
+  width: 350px;
+  padding: 0 10px;
+}
+
+.message-header {
+  height: 40px;
+}
+
+.modal-select-users {
+  width: 100% !important;
+}
+
+.notifications-section {
+  margin: 10px 0;
+  gap: 10px;
+  height: 58vh;
+  overflow: scroll;
+}
+
+.rating-message {
+  width: 95% !important;
+}
+
+.testimonial {
+  min-height: 150px !important;
+}
+
+.rating-star {
+  color: #ffd700 !important;
+}
+
+.no-task > a, .no-expense > a {
+  margin-top: 5px !important;
+}
+
+.feature-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.calendar {
+  max-height: 80vh;
+  min-height: 60vh;
+}
+
+@media (max-width: 768px) {
+  .expenseToPayCard {
+    min-width: 70vw;
+  }
+
+  .addExpenseToPayCard {
+    min-width: 20vw;
+  }
+
+  .edit-task-button, .delete-task-button {
+    display: inline !important;
+  }
+}
