@@ -3,7 +3,7 @@ frontend/node_modules
 
 */package-lock.json
 
-*/.idea
+.idea
 */.vscode
 
 #.env # À décommenter si vous souhaitez ne pas inclure le fichier .env dans votre repo

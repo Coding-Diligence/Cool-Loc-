@@ -1,5 +1,5 @@
 export default () => (`
-  <h1 class="title is-2 has-text-centered">Bienvenue sur Coloc+</h1> 
+  <h1 class="title is-2 has-text-centered">Bienvenue sur CoolLoc</h1> 
 
   <div class="container block is-max-desktop">
     <form action="" method="post" id="create-colo-form" class="box">

@@ -3,7 +3,7 @@
 return [
   'debug' => true,
   'frontendUrl' => [
-    'prod' => 'https://colocplus.com',
+    'prod' => 'https://coolloc.com',
     'dev' => 'http://127.0.0.1:9090',
   ],
 ];

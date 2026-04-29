@@ -1,1 +1,1 @@
-# Cool-Loc-
+# Cool-Loc

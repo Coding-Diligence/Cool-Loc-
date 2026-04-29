@@ -14,7 +14,7 @@ const Controller = class {
       *
       * @return {void}
      */
-    document.title = title ? `${title} - Coloc+` : 'Coloc+';
+    document.title = title ? `${title} - CoolLoc` : 'CoolLoc';
   }
 
   async getNotifications() {
